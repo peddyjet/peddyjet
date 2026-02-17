@@ -1,27 +1,21 @@
-# About Peddyjet
-Peddyjet is the owner of the software development firm X1 Games. Her true name is Katie Page, and is based in Lincolnshire, UK.
+# 👋🏻 Katie Page
+Hi! I'm Katie Page, a third-year student at the University of Lincoln looking to enter future roles in AI/ML research. 
+On the side, I manage a thriving software development partnership, [X1 Labs](https://www.x1labs.co.uk/). We are notable for our award-winning game titles and
+high-quality websites for small businesses.
 
-# About Katie Page
-Hello; I'm Katie Page. I have been in software development since mid 2018, but I truly started early 2020. I am fluent in the languages of:
-- C#
-- HTML/CSS/JS
-- TypeScript
+## 🔧 My Work
+Much of my past work has been in games development, evidenced by my past GitHub repositories. 
+However, as of 2024, I have channeled my energy onto research and research-adjacent fields, both to better my degree's prospects and to prepare myself for the workforce.
+As of recently, my work has been dedicated to Agentic Artificial intelligence and its applications in novel fields.
+
+I prefer to code in C#, F# and Typescript, however, am familiar with, and frequently work in:
 - Python
-
-However, I also know the fundamentals of:
-- F#
-- Bash
+- JavaScript/HTML/CSS
+- C/C++
 - Lua
-- Rust
-- C++/C
-- Visual Basic
+- Bash
+- Java
 
-I mostly do game development in my spare time, however, I also work on my open source projects, such as **TLCS**.
-For my portfolio, please visit [my website](https://x1.games)
-
-# About X1 Games
-At X1 Games, we don’t just make software that meets a minimum viable product, but we make sure that all our code is semantic, and the end-user will never be left disappointed. We have a pledge that our customers will forever decide the fate of our projects, and that money will never be the root of an action.
-
-As it says in our name, we pride ourselves on making affordable games that are accessible to all. The vast majority of our games are free, however our array of premium games will undoubtably be of an extraordinary quality.
-
-For more information, please visit [x1.games](https://x1.games)
+## 📱 Reach Out
+I'm more than happy to hear from you! If you have any enquiries regarding my employment or personal projects, feel free to contact my [Bluesky](https://bsky.app/profile/katie.x1labs.co.uk) or my [LinkedIn](https://www.linkedin.com/in/peddyjet/).
+For business enquiries, you may contact [katie@x1labs.co.uk](mailto:katie@x1labs.co.uk) (preferred), or call +447704988287
