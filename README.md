@@ -1,5 +1,5 @@
 # 👋🏻 Katie Page
-Hi! I'm Katie Page, a (soon to be) master's student at the University of East Anglia looking to enter future roles in AI/ML research. 
+Hi! I'm Katie Page, a master's student at the University of East Anglia looking to enter future roles in AI/ML research. 
 On the side, I manage a thriving software development and AI research partnership, [X1 Labs](https://www.x1labs.co.uk/). We are notable for our award-winning game titles and
 high-quality websites for small businesses.
 
